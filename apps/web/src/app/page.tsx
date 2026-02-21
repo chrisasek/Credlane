@@ -91,6 +91,12 @@ export default function Home() {
                   <b>Starter Lane:</b> New wallets can still earn by completing starter tasks safely.
                 </div>
               )}
+
+              {score === null && (
+                <p style={{ color: "#666", fontSize: 14 }}>
+                  No FairScore available yet. You’re placed in the Starter Lane by default.
+                </p>
+              )}
             </>
           )}
         </div>

@@ -40,6 +40,15 @@ FairScore is used at every critical decision point:
 
 Rules: see [`docs/fairscore-rules.md`](docs/fairscore-rules.md)
 
+### Authentication
+CredLane proxies all FairScale API requests through the backend.
+
+All FairScale endpoints require authentication via the `fairkey` header.
+This key is stored securely in the backend environment and never exposed to the frontend.
+
+If the FairScale API is unavailable or the key is missing, users are safely defaulted
+to the Starter Lane (Tier 0) to prevent risk.
+
 ---
 
 ## Architecture
